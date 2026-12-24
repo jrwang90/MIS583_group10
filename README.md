@@ -1,6 +1,4 @@
-# Social_Media_Popularity_Prediction
 # 基於注意力與門控融合機制之社群媒體熱門程度預測
-
 Social Media Popularity Prediction Using Attention-Gated Fusion
 
 ## 1. 專案簡介（Project Overview）
