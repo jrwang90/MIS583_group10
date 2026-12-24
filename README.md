@@ -1,4 +1,5 @@
 # 基於注意力與門控融合機制之社群媒體熱門程度預測
+sutdent:M144020051 Wang Chih-Chieh · B124011015 Tseng Guan-Yao
 Social Media Popularity Prediction Using Attention-Gated Fusion
 
 ## 1. 專案簡介（Project Overview）
