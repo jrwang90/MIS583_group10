@@ -119,10 +119,10 @@ https://smp-challenge.com/download_image.html
 - train_category.zip
 - train_temporalspatial_information.zip
 - train_text.zip
-- train_user_data_part01.zip
-- train_user_data_part02.zip
-- train_user_data_part03.zip
-- train_user_data_part04.zip
+- train_user_data_fixed_part01.zip
+- train_user_data_fixed_part02.zip
+- train_user_data_fixed_part03.zip
+- train_user_data_fixed_part04.zip
 
 所有 ZIP 壓縮檔皆可獨立解壓縮，且單一壓縮檔大小皆低於 25 MB。
 
